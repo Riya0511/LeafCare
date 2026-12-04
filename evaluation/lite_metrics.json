@@ -1,0 +1,12 @@
+{
+  "scope": "Same PlantVillage laboratory pilot holdout, desktop CPU interpreter, not mobile or field validation",
+  "sha256": "04f62b504b31578da79c3e487e5e4c36ae8ccb796ac6d8a515c21d79bf6de1b0",
+  "base_model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b",
+  "test_count": 228,
+  "test_accuracy": 0.8114035087719298,
+  "macro_f1": 0.8066404355878042,
+  "baseline_top1_agreement": 0.9429824561403509,
+  "median_interpreter_ms": 9.672009000041726,
+  "model_size_bytes": 2689744,
+  "threads": 2
+}

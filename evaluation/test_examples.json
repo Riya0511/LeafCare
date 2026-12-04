@@ -1,0 +1,1826 @@
+[
+  {
+    "actual": "Apple___Apple_scab",
+    "predicted": "Tomato___Late_blight",
+    "score": 0.8945930600166321,
+    "image": "/test-images/2e7192b7bdbe833031da02f0.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Apple___Apple_scab/dfa24368-8ba9-4c02-9c3e-9e9a62a8d479___FREC_Scab%203215.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Apple___Apple_scab",
+    "predicted": "Cherry_(including_sour)___Powdery_mildew",
+    "score": 0.3044431805610657,
+    "image": "/test-images/362852204afe3179e7abbe55.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Apple___Apple_scab/c0f4f71a-8f53-4a0a-816f-d400a445680a___FREC_Scab%203459.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Apple___Apple_scab",
+    "predicted": "Apple___Apple_scab",
+    "score": 0.6461809873580933,
+    "image": "/test-images/432f509ba3f94e2b39d20618.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Apple___Apple_scab/5cd3df15-31a2-4076-9d1a-8735fa1dccdf___FREC_Scab%203410.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Apple___Apple_scab",
+    "predicted": "Apple___Apple_scab",
+    "score": 0.9587529301643372,
+    "image": "/test-images/7533873869407b47431218a2.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Apple___Apple_scab/debd9885-73c5-4ba8-9a95-f820846cec77___FREC_Scab%203433.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Apple___Apple_scab",
+    "predicted": "Squash___Powdery_mildew",
+    "score": 0.4139043092727661,
+    "image": "/test-images/9dd4bb205a9159321fd5ff42.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Apple___Apple_scab/ac8466c6-8a4f-4757-bb4d-d63f4b6a6928___FREC_Scab%203436.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Apple___Apple_scab",
+    "predicted": "Apple___Apple_scab",
+    "score": 0.7974362373352051,
+    "image": "/test-images/fae28159c83d59ba12750b20.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Apple___Apple_scab/895252c3-5047-4e87-8e13-2cdd765f3e0a___FREC_Scab%203056.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Apple___Black_rot",
+    "predicted": "Apple___Black_rot",
+    "score": 0.9632067680358887,
+    "image": "/test-images/2ab4019a4134123f1d287019.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Apple___Black_rot/67a17e09-3409-4515-bde6-cb739d679f64___JR_FrgE.S%208708.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Apple___Black_rot",
+    "predicted": "Apple___Black_rot",
+    "score": 0.6484763026237488,
+    "image": "/test-images/3b5d661a6796139c44c9d875.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Apple___Black_rot/4e6311ab-8927-4147-9857-a669f2268cb1___JR_FrgE.S%208726.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Apple___Black_rot",
+    "predicted": "Apple___Black_rot",
+    "score": 0.9940667152404785,
+    "image": "/test-images/5245284a492f27e3c1509768.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Apple___Black_rot/ebe0af1e-91e2-4f41-bea2-179e720da94b___JR_FrgE.S%208750.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Apple___Black_rot",
+    "predicted": "Apple___Black_rot",
+    "score": 0.6380451321601868,
+    "image": "/test-images/7d3291090c626caf2dda4776.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Apple___Black_rot/f1844803-f6fb-4cfb-851e-b9095fb40c9e___JR_FrgE.S%202898.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Apple___Black_rot",
+    "predicted": "Apple___Black_rot",
+    "score": 0.9990736246109009,
+    "image": "/test-images/95a4116e1eb456c7222d31fb.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Apple___Black_rot/91270769-9fc1-4544-bb8e-b48450b7ad62___JR_FrgE.S%202953.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Apple___Black_rot",
+    "predicted": "Apple___Black_rot",
+    "score": 0.9927319884300232,
+    "image": "/test-images/c10f242a6753d558b71b9874.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Apple___Black_rot/a77bffea-c0d7-4c29-bf1a-9401fb8d42ad___JR_FrgE.S%202872.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Apple___Cedar_apple_rust",
+    "predicted": "Apple___Cedar_apple_rust",
+    "score": 0.9918228983879089,
+    "image": "/test-images/1ab48ac7da9679ec602c3573.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Apple___Cedar_apple_rust/57a522fe-b1f4-47e0-9b4c-b30635b402f7___FREC_C.Rust%204226.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Apple___Cedar_apple_rust",
+    "predicted": "Cherry_(including_sour)___Powdery_mildew",
+    "score": 0.36165544390678406,
+    "image": "/test-images/229326602201feaec36aeae5.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Apple___Cedar_apple_rust/cdb4821f-1d1b-4f61-982f-2057ca1b7ecb___FREC_C.Rust%204270.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Apple___Cedar_apple_rust",
+    "predicted": "Apple___Cedar_apple_rust",
+    "score": 0.9613505005836487,
+    "image": "/test-images/5418d035bb33846c59008cce.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Apple___Cedar_apple_rust/af89cf7a-446b-4a39-b454-99a611c10ed2___FREC_C.Rust%203862.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Apple___Cedar_apple_rust",
+    "predicted": "Apple___Cedar_apple_rust",
+    "score": 0.9993516802787781,
+    "image": "/test-images/d03213b7ead484d139802d22.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Apple___Cedar_apple_rust/6ddafe85-27e6-4ca2-915f-2db6015cdf29___FREC_C.Rust%203983.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Apple___Cedar_apple_rust",
+    "predicted": "Apple___Cedar_apple_rust",
+    "score": 0.9992864727973938,
+    "image": "/test-images/f449f994dafb9d99d1b9f838.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Apple___Cedar_apple_rust/d2465b2c-5b95-4557-b086-211e6e7a73d2___FREC_C.Rust%200045.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Apple___Cedar_apple_rust",
+    "predicted": "Peach___Bacterial_spot",
+    "score": 0.8523530960083008,
+    "image": "/test-images/fab2580df3f9abf7a61154c7.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Apple___Cedar_apple_rust/c1d81b03-9e29-4f99-813b-1a9578defbc8___FREC_C.Rust%203942.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Apple___healthy",
+    "predicted": "Apple___healthy",
+    "score": 0.8294119834899902,
+    "image": "/test-images/1773bb606149873b0b30da4f.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Apple___healthy/9871fd63-1ee8-436a-a1b3-c6104350400b___RS_HL%205693.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Apple___healthy",
+    "predicted": "Apple___healthy",
+    "score": 0.5823934078216553,
+    "image": "/test-images/206241087154ebb994101389.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Apple___healthy/a1788b2d-2440-4087-b2b8-166029c423ef___RS_HL%205713.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Apple___healthy",
+    "predicted": "Apple___healthy",
+    "score": 0.7229794859886169,
+    "image": "/test-images/553f5a76de17d6f7dc5da93a.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Apple___healthy/c1d50cb3-894c-4cfa-b414-b0a81b8cfbe6___RS_HL%207405.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Apple___healthy",
+    "predicted": "Apple___healthy",
+    "score": 0.9933810234069824,
+    "image": "/test-images/5d25a50c3dcb43830184b300.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Apple___healthy/2408e9ef-1a03-44f4-9432-e24113c409e3___RS_HL%207556.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Apple___healthy",
+    "predicted": "Apple___healthy",
+    "score": 0.9099270105361938,
+    "image": "/test-images/6749ca463e0fb8402390faac.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Apple___healthy/dab82d8b-05d6-4f3c-8ab7-666b6cc46d72___RS_HL%207874.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Apple___healthy",
+    "predicted": "Apple___healthy",
+    "score": 0.9919702410697937,
+    "image": "/test-images/85ce7b1da648b83e9c5e12b6.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Apple___healthy/cb237ceb-a536-4864-a5df-34aafa90dc5e___RS_HL%207871.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Blueberry___healthy",
+    "predicted": "Blueberry___healthy",
+    "score": 0.9997649788856506,
+    "image": "/test-images/0445f61916ab0f08c96e2777.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Blueberry___healthy/bb0b4815-2e31-4669-a2f0-a17ee87f5738___RS_HL%200494.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Blueberry___healthy",
+    "predicted": "Blueberry___healthy",
+    "score": 0.999495267868042,
+    "image": "/test-images/0a5ef78f93cff96c9c6d8808.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Blueberry___healthy/648dd675-b63d-44ea-897a-c57736deb447___RS_HL%205267.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Blueberry___healthy",
+    "predicted": "Blueberry___healthy",
+    "score": 0.9968576431274414,
+    "image": "/test-images/0b553d69d750d7c26faf4ca1.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Blueberry___healthy/4d08b3ea-c4e7-4600-9a50-8247ff0d1560___RS_HL%200498.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Blueberry___healthy",
+    "predicted": "Blueberry___healthy",
+    "score": 0.9952162504196167,
+    "image": "/test-images/19e414c0b6c192c9747b0215.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Blueberry___healthy/5e116e83-e01a-408e-8cfd-33e2727a909e___RS_HL%200742.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Blueberry___healthy",
+    "predicted": "Blueberry___healthy",
+    "score": 0.9978665709495544,
+    "image": "/test-images/340d0d716cf6beb35eb03583.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Blueberry___healthy/3d587365-547f-4b93-9587-ab581fb01880___RS_HL%200605.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Blueberry___healthy",
+    "predicted": "Blueberry___healthy",
+    "score": 0.9983054399490356,
+    "image": "/test-images/e7566d8b758ddc406112c73a.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Blueberry___healthy/abda0a09-b586-48d9-b785-92790098fa86___RS_HL%205427.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Cherry_(including_sour)___Powdery_mildew",
+    "predicted": "Cherry_(including_sour)___Powdery_mildew",
+    "score": 0.9612577557563782,
+    "image": "/test-images/2c75e54367c5696d7182ff48.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Cherry_%28including_sour%29___Powdery_mildew/e351c2d8-2fad-49af-9994-7d4f95cbf1e2___FREC_Pwd.M%205033.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Cherry_(including_sour)___Powdery_mildew",
+    "predicted": "Cherry_(including_sour)___Powdery_mildew",
+    "score": 0.9557388424873352,
+    "image": "/test-images/35a780fbc0af3579642741e3.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Cherry_%28including_sour%29___Powdery_mildew/525e0e62-573a-4a9c-9955-bd2f4ae39bad___FREC_Pwd.M%204531.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Cherry_(including_sour)___Powdery_mildew",
+    "predicted": "Cherry_(including_sour)___Powdery_mildew",
+    "score": 0.8249809145927429,
+    "image": "/test-images/553297d81e2dfaed74434b8e.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Cherry_%28including_sour%29___Powdery_mildew/763ede8b-c6f1-4e82-8326-1b240c17103f___FREC_Pwd.M%205106.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Cherry_(including_sour)___Powdery_mildew",
+    "predicted": "Cherry_(including_sour)___Powdery_mildew",
+    "score": 0.7898234724998474,
+    "image": "/test-images/af51fa0caafea368a978ec9b.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Cherry_%28including_sour%29___Powdery_mildew/98d9907e-a81b-4f0f-b282-e5736aa29eb1___FREC_Pwd.M%204573.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Cherry_(including_sour)___Powdery_mildew",
+    "predicted": "Cherry_(including_sour)___Powdery_mildew",
+    "score": 0.9844428896903992,
+    "image": "/test-images/bb651064b44824c4d984c38b.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Cherry_%28including_sour%29___Powdery_mildew/34db0ad3-64b1-4369-a52f-04641800a4c9___FREC_Pwd.M%200316.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Cherry_(including_sour)___Powdery_mildew",
+    "predicted": "Cherry_(including_sour)___Powdery_mildew",
+    "score": 0.9946371912956238,
+    "image": "/test-images/c951cb18775e573e023c6584.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Cherry_%28including_sour%29___Powdery_mildew/245733d5-60d3-4db2-8843-134b973b6e6b___FREC_Pwd.M%204665.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Cherry_(including_sour)___healthy",
+    "predicted": "Cherry_(including_sour)___healthy",
+    "score": 0.9853616952896118,
+    "image": "/test-images/372a754341e3f4f86695787e.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Cherry_%28including_sour%29___healthy/2ef7d568-64dd-432c-8a73-5a0029c13897___JR_HL%209711.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Cherry_(including_sour)___healthy",
+    "predicted": "Cherry_(including_sour)___healthy",
+    "score": 0.9965649247169495,
+    "image": "/test-images/574c896ac4db3337155a672b.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Cherry_%28including_sour%29___healthy/b1f2ebdb-4e50-4365-92e3-29dfaf7e759a___JR_HL%204011.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Cherry_(including_sour)___healthy",
+    "predicted": "Cherry_(including_sour)___healthy",
+    "score": 0.9445351958274841,
+    "image": "/test-images/655b9a464dcf31d807ecf249.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Cherry_%28including_sour%29___healthy/bacb46de-7443-49ff-a0d9-c5b60a83f2c0___JR_HL%204256.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Cherry_(including_sour)___healthy",
+    "predicted": "Cherry_(including_sour)___healthy",
+    "score": 0.997521698474884,
+    "image": "/test-images/7ab6b8da17c51ed2aee10dfa.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Cherry_%28including_sour%29___healthy/93c3cace-b855-4282-917b-8dcd30e8c1d7___JR_HL%209702.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Cherry_(including_sour)___healthy",
+    "predicted": "Cherry_(including_sour)___healthy",
+    "score": 0.9901750087738037,
+    "image": "/test-images/dcae31eb9e5cbd368661a796.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Cherry_%28including_sour%29___healthy/e22e74d7-7cc6-4e83-a494-cf022c809544___JR_HL%209887.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Cherry_(including_sour)___healthy",
+    "predicted": "Cherry_(including_sour)___healthy",
+    "score": 0.9636091589927673,
+    "image": "/test-images/f232e060d4929018f17803b3.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Cherry_%28including_sour%29___healthy/319abe40-ce3e-485c-8651-6c98f5f06e69___JR_HL%204069.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+    "predicted": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+    "score": 0.9549887776374817,
+    "image": "/test-images/2a3c519f43bb1ee90418f88f.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Corn_%28maize%29___Cercospora_leaf_spot%20Gray_leaf_spot/398cdfcf-3bc5-486c-ab4e-8bce2f2bbc23___RS_GLSp%209333.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+    "predicted": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+    "score": 0.5975899696350098,
+    "image": "/test-images/4e4336e7cf46b6a015057396.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Corn_%28maize%29___Cercospora_leaf_spot%20Gray_leaf_spot/3bc19f2c-2ab4-4a1c-bd0f-e0a322058b8b___RS_GLSp%204423.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+    "predicted": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+    "score": 0.9605157971382141,
+    "image": "/test-images/5b5f83781f9fa8c89137bec8.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Corn_%28maize%29___Cercospora_leaf_spot%20Gray_leaf_spot/48beb71e-555f-4510-9951-a57f7edce204___RS_GLSp%209334.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+    "predicted": "Corn_(maize)___Northern_Leaf_Blight",
+    "score": 0.9578799605369568,
+    "image": "/test-images/9ba0931e3046957c36d33f2d.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Corn_%28maize%29___Cercospora_leaf_spot%20Gray_leaf_spot/2162861c-60d9-4831-b922-362d70a47b92___RS_GLSp%204554.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+    "predicted": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+    "score": 0.6841593384742737,
+    "image": "/test-images/ccfbe19f1549ec3a0bf3e382.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Corn_%28maize%29___Cercospora_leaf_spot%20Gray_leaf_spot/3fefc48b-6431-4c5c-acc7-19217866da5b___RS_GLSp%209292.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+    "predicted": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+    "score": 0.8367238640785217,
+    "image": "/test-images/f7b45110a85382603c3e7d40.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Corn_%28maize%29___Cercospora_leaf_spot%20Gray_leaf_spot/9103b8e5-919c-4d08-a282-25176874769c___RS_GLSp%204653.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Corn_(maize)___Common_rust_",
+    "predicted": "Corn_(maize)___Common_rust_",
+    "score": 0.9999663829803467,
+    "image": "/test-images/0a15aed594af369266f48f1c.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Corn_%28maize%29___Common_rust_/RS_Rust%202120.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Corn_(maize)___Common_rust_",
+    "predicted": "Corn_(maize)___Common_rust_",
+    "score": 0.999991774559021,
+    "image": "/test-images/0f686ce27f676918355ba6fa.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Corn_%28maize%29___Common_rust_/RS_Rust%201882.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Corn_(maize)___Common_rust_",
+    "predicted": "Corn_(maize)___Common_rust_",
+    "score": 0.9985647797584534,
+    "image": "/test-images/55c170109e28e74cdd4de3f7.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Corn_%28maize%29___Common_rust_/RS_Rust%201719.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Corn_(maize)___Common_rust_",
+    "predicted": "Corn_(maize)___Common_rust_",
+    "score": 0.999894380569458,
+    "image": "/test-images/c11ccbd618cf456a53b1edf0.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Corn_%28maize%29___Common_rust_/RS_Rust%202627.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Corn_(maize)___Common_rust_",
+    "predicted": "Corn_(maize)___Common_rust_",
+    "score": 0.9919123649597168,
+    "image": "/test-images/f16c8decd2b631e949cbad9e.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Corn_%28maize%29___Common_rust_/RS_Rust%201708.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Corn_(maize)___Common_rust_",
+    "predicted": "Corn_(maize)___Common_rust_",
+    "score": 0.9867566823959351,
+    "image": "/test-images/fa27d08b06f2ad48a8b092aa.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Corn_%28maize%29___Common_rust_/RS_Rust%202481.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Corn_(maize)___Northern_Leaf_Blight",
+    "predicted": "Corn_(maize)___Northern_Leaf_Blight",
+    "score": 0.9557417035102844,
+    "image": "/test-images/94c0b92f181137e485c15f26.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Corn_%28maize%29___Northern_Leaf_Blight/2c2dd54a-38b2-4b9b-833a-52c5ed1ccede___RS_NLB%204050.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Corn_(maize)___Northern_Leaf_Blight",
+    "predicted": "Corn_(maize)___Northern_Leaf_Blight",
+    "score": 0.7859494090080261,
+    "image": "/test-images/a5f1985e75a5419500d7c227.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Corn_%28maize%29___Northern_Leaf_Blight/08afb40d-4814-481d-a0a7-760034a2e81b___RS_NLB%203657.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Corn_(maize)___Northern_Leaf_Blight",
+    "predicted": "Corn_(maize)___Northern_Leaf_Blight",
+    "score": 0.9818792939186096,
+    "image": "/test-images/ac63c773b8cff4b8d883d637.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Corn_%28maize%29___Northern_Leaf_Blight/a3d50e22-77d3-4bde-a749-0b9f3d7448f7___RS_NLB%200796.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Corn_(maize)___Northern_Leaf_Blight",
+    "predicted": "Corn_(maize)___Northern_Leaf_Blight",
+    "score": 0.7042363286018372,
+    "image": "/test-images/c8a8b4ddd37141f85867af40.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Corn_%28maize%29___Northern_Leaf_Blight/dc425939-95f6-4cec-b669-73d61947c66b___RS_NLB%200834.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Corn_(maize)___Northern_Leaf_Blight",
+    "predicted": "Corn_(maize)___Northern_Leaf_Blight",
+    "score": 0.9927992820739746,
+    "image": "/test-images/cf54928fe86b17ce201f9f5f.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Corn_%28maize%29___Northern_Leaf_Blight/ef51615e-208a-4af4-a392-29abe4c5d008___RS_NLB%204062%20copy%202.jpg",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Corn_(maize)___Northern_Leaf_Blight",
+    "predicted": "Corn_(maize)___Northern_Leaf_Blight",
+    "score": 0.9971045851707458,
+    "image": "/test-images/fc4fa7a27b78478d5db7ddd4.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Corn_%28maize%29___Northern_Leaf_Blight/53cd35a7-f989-4813-9c79-a3af9d175b90___RS_NLB%200758.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Corn_(maize)___healthy",
+    "predicted": "Corn_(maize)___healthy",
+    "score": 0.9989769458770752,
+    "image": "/test-images/2786f514b212a1de0ee086a5.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Corn_%28maize%29___healthy/2be26495-e939-40f5-9ef8-e378543bf2c5___R.S_HL%207962%20copy%202.jpg",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Corn_(maize)___healthy",
+    "predicted": "Corn_(maize)___healthy",
+    "score": 0.9995356798171997,
+    "image": "/test-images/9815a70a15b9ab11ffa2fd43.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Corn_%28maize%29___healthy/97433b9f-77bb-4279-b9d2-7b7bd6e12f5d___R.S_HL%207941%20copy%202.jpg",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Corn_(maize)___healthy",
+    "predicted": "Corn_(maize)___healthy",
+    "score": 0.9999909400939941,
+    "image": "/test-images/a6e71663d798c83e6ce0d91c.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Corn_%28maize%29___healthy/3e60a3ab-304e-4620-ac3a-9e255ce0c779___R.S_HL%208207%20copy.jpg",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Corn_(maize)___healthy",
+    "predicted": "Corn_(maize)___healthy",
+    "score": 0.9996522665023804,
+    "image": "/test-images/bd4c8992130c4c04ebe7fbcc.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Corn_%28maize%29___healthy/bad97c4f-6d48-4637-b496-0d74f579db66___R.S_HL%205549%20copy.jpg",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Corn_(maize)___healthy",
+    "predicted": "Corn_(maize)___healthy",
+    "score": 0.9998466968536377,
+    "image": "/test-images/eaa5b0b5ca75b99875528dcf.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Corn_%28maize%29___healthy/9fd94da5-5b0b-436a-8097-2288ec52a0f1___R.S_HL%208110%20copy.jpg",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Corn_(maize)___healthy",
+    "predicted": "Corn_(maize)___healthy",
+    "score": 0.9996040463447571,
+    "image": "/test-images/f1027b64340cb2191a3a8aca.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Corn_%28maize%29___healthy/81ec1ee6-7ff1-4811-8bf0-f97870a71a84___R.S_HL%208133%20copy%202.jpg",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Grape___Black_rot",
+    "predicted": "Grape___Black_rot",
+    "score": 0.9999643564224243,
+    "image": "/test-images/484f47cf26dc97fcf8466bdb.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Grape___Black_rot/d38acc54-e479-4a30-bc31-f10f569ff63b___FAM_B.Rot%203067.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Grape___Black_rot",
+    "predicted": "Grape___Esca_(Black_Measles)",
+    "score": 0.5173786878585815,
+    "image": "/test-images/6fd9a303a2fcb09212e04bd6.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Grape___Black_rot/53e3967e-a5cf-47b0-a2aa-08f0de24b815___FAM_B.Rot%200423.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Grape___Black_rot",
+    "predicted": "Grape___Black_rot",
+    "score": 0.8739210963249207,
+    "image": "/test-images/829aacf5e6b076646a223cd9.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Grape___Black_rot/d23c80a1-7e0e-45cc-97fd-03b386eb0943___FAM_B.Rot%200517.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Grape___Black_rot",
+    "predicted": "Grape___Black_rot",
+    "score": 0.9942723512649536,
+    "image": "/test-images/ad9cbc2f4738a05761110f7d.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Grape___Black_rot/73e582d5-9e4d-4208-a206-c85050968f6f___FAM_B.Rot%205083.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Grape___Black_rot",
+    "predicted": "Grape___Esca_(Black_Measles)",
+    "score": 0.4171404540538788,
+    "image": "/test-images/b75c06bf714f107403db9942.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Grape___Black_rot/7ea77255-d587-474e-a4ab-f25e78c41fa0___FAM_B.Rot%203468.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Grape___Black_rot",
+    "predicted": "Grape___Black_rot",
+    "score": 0.9853319525718689,
+    "image": "/test-images/d103ef769f5d07abf794ea4f.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Grape___Black_rot/c00ea3f6-3316-4328-8ff5-2849c6a18719___FAM_B.Rot%205048.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Grape___Esca_(Black_Measles)",
+    "predicted": "Grape___Esca_(Black_Measles)",
+    "score": 0.9882893562316895,
+    "image": "/test-images/1faa9aa61302b78cff397750.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Grape___Esca_%28Black_Measles%29/28db1d81-876f-466f-97ac-c009bae14501___FAM_B.Msls%203929.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Grape___Esca_(Black_Measles)",
+    "predicted": "Grape___Esca_(Black_Measles)",
+    "score": 0.9904868006706238,
+    "image": "/test-images/4e0068c8f60e0f658a1d5d21.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Grape___Esca_%28Black_Measles%29/7cdad685-1757-4e00-9f39-4c45bf2ad4ec___FAM_B.Msls%201188.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Grape___Esca_(Black_Measles)",
+    "predicted": "Grape___Esca_(Black_Measles)",
+    "score": 0.997261643409729,
+    "image": "/test-images/be19de7053dbc1d8fecad435.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Grape___Esca_%28Black_Measles%29/cc0cffcf-3a33-4ba5-a4b8-6b5a4dfc4689___FAM_B.Msls%204380.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Grape___Esca_(Black_Measles)",
+    "predicted": "Grape___Esca_(Black_Measles)",
+    "score": 0.9999200105667114,
+    "image": "/test-images/d1249c98ea1d2d1c8e026d98.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Grape___Esca_%28Black_Measles%29/df11f62e-738e-4879-b37c-8f6ba65cde0c___FAM_B.Msls%201129.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Grape___Esca_(Black_Measles)",
+    "predicted": "Grape___Esca_(Black_Measles)",
+    "score": 0.9907920360565186,
+    "image": "/test-images/f0dd4302489154a5153ad14f.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Grape___Esca_%28Black_Measles%29/28a93822-184d-4d73-9fd1-1c3ebf1e72fc___FAM_B.Msls%200861.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Grape___Esca_(Black_Measles)",
+    "predicted": "Grape___Esca_(Black_Measles)",
+    "score": 0.9996482133865356,
+    "image": "/test-images/f5b5df701823bee36b50c940.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Grape___Esca_%28Black_Measles%29/d7cc174f-080d-4587-943d-700429fb6dff___FAM_B.Msls%204225.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)",
+    "predicted": "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)",
+    "score": 0.9991492033004761,
+    "image": "/test-images/32a8048a476b8000d7cf8eb9.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Grape___Leaf_blight_%28Isariopsis_Leaf_Spot%29/6de7714a-0a56-4510-8088-3962b457a4fd___FAM_L.Blight%204580.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)",
+    "predicted": "Strawberry___Leaf_scorch",
+    "score": 0.6609781980514526,
+    "image": "/test-images/374dd73eae929b5013d13530.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Grape___Leaf_blight_%28Isariopsis_Leaf_Spot%29/66611e37-7ab9-4b37-a6b2-57ac36024b78___FAM_L.Blight%204968.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)",
+    "predicted": "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)",
+    "score": 0.994229793548584,
+    "image": "/test-images/493fa6c4b15e8c162f4bc2c4.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Grape___Leaf_blight_%28Isariopsis_Leaf_Spot%29/933d5cab-bd77-40e2-bd52-ceec675ec1dc___FAM_L.Blight%203774.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)",
+    "predicted": "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)",
+    "score": 0.9846751093864441,
+    "image": "/test-images/683732019fc5b40129787503.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Grape___Leaf_blight_%28Isariopsis_Leaf_Spot%29/caa24bc6-c55d-4730-856f-a397108a7887___FAM_L.Blight%204756.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)",
+    "predicted": "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)",
+    "score": 0.9999723434448242,
+    "image": "/test-images/aec24db39fa4a5db4a18896f.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Grape___Leaf_blight_%28Isariopsis_Leaf_Spot%29/b8a75e09-0ac8-4ed5-8999-4a234a740e92___FAM_L.Blight%204732.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)",
+    "predicted": "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)",
+    "score": 0.7108888626098633,
+    "image": "/test-images/ccc7dd8bde4abf0029f7475e.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Grape___Leaf_blight_%28Isariopsis_Leaf_Spot%29/cdb32553-9038-435f-b747-a60e1641f640___FAM_L.Blight%201691.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Grape___healthy",
+    "predicted": "Grape___healthy",
+    "score": 0.9981335997581482,
+    "image": "/test-images/44c142553a462047547fac25.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Grape___healthy/00e00912-bf75-4cf8-8b7d-ad64b73bea5f___Mt.N.V_HL%206067.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Grape___healthy",
+    "predicted": "Grape___healthy",
+    "score": 0.9791718125343323,
+    "image": "/test-images/62c64f375073b1707a35a47e.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Grape___healthy/f6bca207-2928-4753-b867-ec5f25361334___Mt.N.V_HL%209113.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Grape___healthy",
+    "predicted": "Grape___healthy",
+    "score": 0.9998983144760132,
+    "image": "/test-images/6b3122af73de928ad3f132d0.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Grape___healthy/63a683df-44e9-410f-b04c-c07220e3b9a3___Mt.N.V_HL%209089.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Grape___healthy",
+    "predicted": "Grape___healthy",
+    "score": 0.9990007281303406,
+    "image": "/test-images/818eab693a31443114ba12d8.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Grape___healthy/6f771370-1fb8-440e-a23f-4e0f29dbd65b___Mt.N.V_HL%206150.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Grape___healthy",
+    "predicted": "Grape___healthy",
+    "score": 0.9605261087417603,
+    "image": "/test-images/8e3beb2ae445b6697bdba359.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Grape___healthy/28c615fe-bb32-4003-9178-1f130c84c0a3___Mt.N.V_HL%209129.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Grape___healthy",
+    "predicted": "Grape___healthy",
+    "score": 0.9948116540908813,
+    "image": "/test-images/edc062c79e523454bd26cd99.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Grape___healthy/87c9d8e2-3009-4e40-9db4-8fe35ab76599___Mt.N.V_HL%206058.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Orange___Haunglongbing_(Citrus_greening)",
+    "predicted": "Orange___Haunglongbing_(Citrus_greening)",
+    "score": 0.9777836203575134,
+    "image": "/test-images/8315a3826e5e1aa6b2df7c8a.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Orange___Haunglongbing_%28Citrus_greening%29/a3c1cc01-5576-4a46-b9ef-e9b81282a006___UF.Citrus_HLB_Lab%200161.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Orange___Haunglongbing_(Citrus_greening)",
+    "predicted": "Orange___Haunglongbing_(Citrus_greening)",
+    "score": 0.5745792984962463,
+    "image": "/test-images/8623e483a4b08246819761a6.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Orange___Haunglongbing_%28Citrus_greening%29/43af7f89-ebb0-429e-96b2-a11f36458168___UF.Citrus_HLB_Lab%200806.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Orange___Haunglongbing_(Citrus_greening)",
+    "predicted": "Orange___Haunglongbing_(Citrus_greening)",
+    "score": 0.7959446310997009,
+    "image": "/test-images/a4e1e2c5ba7c29e777c0bb7b.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Orange___Haunglongbing_%28Citrus_greening%29/6271f9a3-8584-4621-9d09-378db8725794___CREC_HLB%207166.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Orange___Haunglongbing_(Citrus_greening)",
+    "predicted": "Orange___Haunglongbing_(Citrus_greening)",
+    "score": 0.9998824596405029,
+    "image": "/test-images/b676d50f6c34c72b614bf806.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Orange___Haunglongbing_%28Citrus_greening%29/fea8a751-5bf7-431e-9860-358e9b16a859___CREC_HLB%207511.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Orange___Haunglongbing_(Citrus_greening)",
+    "predicted": "Orange___Haunglongbing_(Citrus_greening)",
+    "score": 0.9948863387107849,
+    "image": "/test-images/ece5651141d92d2b409e5566.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Orange___Haunglongbing_%28Citrus_greening%29/cce4add7-09f9-497f-a25c-9ffd29519b0b___UF.Citrus_HLB_Lab%200147.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Orange___Haunglongbing_(Citrus_greening)",
+    "predicted": "Orange___Haunglongbing_(Citrus_greening)",
+    "score": 0.9992098808288574,
+    "image": "/test-images/f053d1f35ed68c370c4ffb18.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Orange___Haunglongbing_%28Citrus_greening%29/b2a922d3-de8e-432f-9bf8-a167d1f8645d___CREC_HLB%204313.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Peach___Bacterial_spot",
+    "predicted": "Tomato___Septoria_leaf_spot",
+    "score": 0.9942785501480103,
+    "image": "/test-images/26a0b90279f87b7a0f58649f.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Peach___Bacterial_spot/6d4d2426-79e6-42df-bdcf-3abb16e803d9___Rut._Bact.S%203475.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Peach___Bacterial_spot",
+    "predicted": "Peach___Bacterial_spot",
+    "score": 0.9850773215293884,
+    "image": "/test-images/514326ffb6b01cf010911b3a.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Peach___Bacterial_spot/b11482db-2932-4ede-85eb-a42340d847dc___Rut._Bact.S%201366.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Peach___Bacterial_spot",
+    "predicted": "Peach___Bacterial_spot",
+    "score": 0.998242974281311,
+    "image": "/test-images/61e85be36f7042ec7751f88e.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Peach___Bacterial_spot/84b13b83-62ea-49c5-ac8a-70817ec0dec0___Rutg._Bact.S%201747.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Peach___Bacterial_spot",
+    "predicted": "Apple___Cedar_apple_rust",
+    "score": 0.7070121169090271,
+    "image": "/test-images/8156c0528bd51c0d1d8de3ef.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Peach___Bacterial_spot/1838dbb2-8e92-4305-935d-5862825ac6c0___Rut._Bact.S%200766.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Peach___Bacterial_spot",
+    "predicted": "Peach___Bacterial_spot",
+    "score": 0.7228817343711853,
+    "image": "/test-images/d40cd44ded1d5302a338b4d0.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Peach___Bacterial_spot/c71acba5-d2ce-4e24-9aee-7633706a306e___Rutg._Bact.S%201351.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Peach___Bacterial_spot",
+    "predicted": "Peach___Bacterial_spot",
+    "score": 0.9994825124740601,
+    "image": "/test-images/d6264966c23b9ce687b007d4.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Peach___Bacterial_spot/fbe7c9f1-a49b-480f-91bc-a662fc6e11a8___Rutg._Bact.S%202073.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Peach___healthy",
+    "predicted": "Peach___healthy",
+    "score": 0.9999120235443115,
+    "image": "/test-images/2bc3a66b7b5863944f5d338b.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Peach___healthy/15fa9ad3-5775-47e7-a8eb-4218000625c9___Rutg._HL%203605.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Peach___healthy",
+    "predicted": "Peach___healthy",
+    "score": 0.9994163513183594,
+    "image": "/test-images/4749481052e49648ebc2ef96.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Peach___healthy/b889fc2e-dc97-43c7-bd44-467976bb274f___Rutg._HL%203535.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Peach___healthy",
+    "predicted": "Peach___healthy",
+    "score": 0.9946655035018921,
+    "image": "/test-images/7993a6c4ddaf066a92ea636e.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Peach___healthy/301918fa-f6bb-4729-acfb-0366a97045ac___Rutg._HL%203723.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Peach___healthy",
+    "predicted": "Peach___healthy",
+    "score": 0.9929212927818298,
+    "image": "/test-images/7d635049ee291cd141751d8f.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Peach___healthy/e7e532ec-6d7f-4c2a-9687-c8b4843048b0___Rutg._HL%202404.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Peach___healthy",
+    "predicted": "Peach___healthy",
+    "score": 0.9995854496955872,
+    "image": "/test-images/b3920101d9d656ace8829f06.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Peach___healthy/5a40aaba-8352-4bd0-bfec-b9fcf89a891b___Rutg._HL%203612.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Peach___healthy",
+    "predicted": "Peach___healthy",
+    "score": 0.9798237085342407,
+    "image": "/test-images/c952b1c0559c348dfaf319d2.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Peach___healthy/4f82e4bd-5144-4da9-a725-27be98f75581___Rutg._HL%203698.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Pepper,_bell___Bacterial_spot",
+    "predicted": "Pepper,_bell___Bacterial_spot",
+    "score": 0.9955999851226807,
+    "image": "/test-images/5715ac2fe1ea957220cdbc87.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Pepper%2C_bell___Bacterial_spot/a50c5b48-03df-44af-8dac-62976376a4cd___JR_B.Spot%203247.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Pepper,_bell___Bacterial_spot",
+    "predicted": "Pepper,_bell___Bacterial_spot",
+    "score": 0.39516353607177734,
+    "image": "/test-images/694925d9efd49ba66d4db662.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Pepper%2C_bell___Bacterial_spot/d301e0ad-26ae-424e-ace7-d38996e15660___JR_B.Spot%208932.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Pepper,_bell___Bacterial_spot",
+    "predicted": "Pepper,_bell___Bacterial_spot",
+    "score": 0.9887931942939758,
+    "image": "/test-images/725e409fe04c10ef7e0519f0.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Pepper%2C_bell___Bacterial_spot/cf99fb0b-98c4-442a-aa0f-dfaab6398e52___JR_B.Spot%203166.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Pepper,_bell___Bacterial_spot",
+    "predicted": "Peach___Bacterial_spot",
+    "score": 0.28286412358283997,
+    "image": "/test-images/8e544024b2e21f55b852b792.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Pepper%2C_bell___Bacterial_spot/ca2cf355-2e1f-4353-b541-7079b06a5893___JR_B.Spot%203117.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Pepper,_bell___Bacterial_spot",
+    "predicted": "Pepper,_bell___Bacterial_spot",
+    "score": 0.9972538352012634,
+    "image": "/test-images/eda5cf45741ae5ed119be9ac.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Pepper%2C_bell___Bacterial_spot/8a9bc15a-fd14-44ac-b8eb-37ea8a209406___NREC_B.Spot%201819.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Pepper,_bell___Bacterial_spot",
+    "predicted": "Pepper,_bell___Bacterial_spot",
+    "score": 0.994616687297821,
+    "image": "/test-images/fd6bf24bdaab39256359b964.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Pepper%2C_bell___Bacterial_spot/91d5631f-83d9-467b-b5f3-48e408594225___NREC_B.Spot%209129.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Pepper,_bell___healthy",
+    "predicted": "Pepper,_bell___healthy",
+    "score": 0.9775616526603699,
+    "image": "/test-images/56329bf39639f2713930529f.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Pepper%2C_bell___healthy/acd50866-d2cf-4a7c-990c-2fd1f49e9cae___JR_HL%207953.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Pepper,_bell___healthy",
+    "predicted": "Pepper,_bell___healthy",
+    "score": 0.9618387222290039,
+    "image": "/test-images/71623a72c50892625020ca1e.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Pepper%2C_bell___healthy/60006156-5cb7-4bae-ad51-8e4a3401e298___JR_HL%207848.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Pepper,_bell___healthy",
+    "predicted": "Pepper,_bell___healthy",
+    "score": 0.872741162776947,
+    "image": "/test-images/7c23f538766a1d3bdba88dbd.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Pepper%2C_bell___healthy/4d420109-050f-4d2a-a0c6-8f2bec2fe381___JR_HL%205951.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Pepper,_bell___healthy",
+    "predicted": "Pepper,_bell___healthy",
+    "score": 0.9312278032302856,
+    "image": "/test-images/8435beaddd56638a425e9e2b.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Pepper%2C_bell___healthy/2d909414-0496-462b-b972-0ae16ee8f1e9___JR_HL%208061.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Pepper,_bell___healthy",
+    "predicted": "Pepper,_bell___healthy",
+    "score": 0.8347271680831909,
+    "image": "/test-images/8becca7502730e14c42b1585.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Pepper%2C_bell___healthy/7c36055a-505d-4fd3-9b2f-d165f1324a92___JR_HL%208265.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Pepper,_bell___healthy",
+    "predicted": "Pepper,_bell___healthy",
+    "score": 0.9896049499511719,
+    "image": "/test-images/e9457b2807fc10c0333a83cb.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Pepper%2C_bell___healthy/b8ef1c18-2390-42d5-8b62-47ddca728b87___JR_HL%208753.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Potato___Early_blight",
+    "predicted": "Potato___Early_blight",
+    "score": 0.9998506307601929,
+    "image": "/test-images/1092850e4274d4e6634818e4.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Potato___Early_blight/467991cb-4b55-4b00-9b18-7ff5efdd7adf___RS_Early.B%207290.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Potato___Early_blight",
+    "predicted": "Potato___Early_blight",
+    "score": 0.9789066910743713,
+    "image": "/test-images/7e552eebae615039a4dbdf6b.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Potato___Early_blight/0898bffc-57aa-4fdb-92d1-fd6a03d2a011___RS_Early.B%206946.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Potato___Early_blight",
+    "predicted": "Potato___Early_blight",
+    "score": 0.9996522665023804,
+    "image": "/test-images/daa7e99eee31072c7f2203be.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Potato___Early_blight/15ab8118-01fb-4e9c-83a9-94ab224d6854___RS_Early.B%207962.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Potato___Early_blight",
+    "predicted": "Potato___Early_blight",
+    "score": 0.9547626972198486,
+    "image": "/test-images/ef28c0b7957e59298bd8fcec.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Potato___Early_blight/4bba904e-b4af-4a81-8252-b8d997bc5057___RS_Early.B%207695.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Potato___Early_blight",
+    "predicted": "Potato___Early_blight",
+    "score": 0.9706636071205139,
+    "image": "/test-images/fc8d1307927f699a334fcaac.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Potato___Early_blight/ad8c76f3-16b3-4d7f-a9e9-cbec8c398d34___RS_Early.B%206694.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Potato___Early_blight",
+    "predicted": "Potato___Early_blight",
+    "score": 0.9909951090812683,
+    "image": "/test-images/fcce005b2b3bc6b5135a412f.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Potato___Early_blight/93c6b48d-cde9-4e8b-bbfb-1a9c06234419___RS_Early.B%207000.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Potato___Late_blight",
+    "predicted": "Potato___Late_blight",
+    "score": 0.8237908482551575,
+    "image": "/test-images/6a467327f107143a0678cf71.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Potato___Late_blight/ec53a246-df50-44c1-a87c-c8296f25f20c___RS_LB%204717.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Potato___Late_blight",
+    "predicted": "Potato___Late_blight",
+    "score": 0.9924650192260742,
+    "image": "/test-images/8639e6f19d5a05fd96c901c7.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Potato___Late_blight/b340ff00-3d44-4394-90c5-797dc39f8389___RS_LB%204953.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Potato___Late_blight",
+    "predicted": "Potato___Late_blight",
+    "score": 0.8641383051872253,
+    "image": "/test-images/aa6db4fc45a7ecc02491aa99.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Potato___Late_blight/a5aabda7-209a-4e1e-966c-de2a1ccc7869___RS_LB%205046.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Potato___Late_blight",
+    "predicted": "Potato___Late_blight",
+    "score": 0.9526792168617249,
+    "image": "/test-images/ea246a9c058d90f247cef18a.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Potato___Late_blight/6148bead-5236-461d-90ca-bc552dc95abc___RS_LB%202983.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Potato___Late_blight",
+    "predicted": "Tomato___Late_blight",
+    "score": 0.7649791836738586,
+    "image": "/test-images/f0ee49651628a1e415636656.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Potato___Late_blight/fff55a7e-2f86-4747-8d31-f1fde3c307aa___RS_LB%203081.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Potato___Late_blight",
+    "predicted": "Tomato___Early_blight",
+    "score": 0.9170249700546265,
+    "image": "/test-images/f6b9247ac8060a3ba8ace2f2.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Potato___Late_blight/93935af4-3aae-4dd6-90d9-fb28e439faf0___RS_LB%203299.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Potato___healthy",
+    "predicted": "Potato___healthy",
+    "score": 0.9979261159896851,
+    "image": "/test-images/355b5b20d2adc2018b248438.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Potato___healthy/b925ad3e-fc49-497d-a6eb-115f0de20800___RS_HL%204170.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Potato___healthy",
+    "predicted": "Soybean___healthy",
+    "score": 0.9163480401039124,
+    "image": "/test-images/6ff1db5b951cbb193c43dda3.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Potato___healthy/1b434c52-7be4-40c4-90d5-13220f1a3eba___RS_HL%205418.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Potato___healthy",
+    "predicted": "Potato___healthy",
+    "score": 0.9995890259742737,
+    "image": "/test-images/9a49e9e1459fd669954b6b13.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Potato___healthy/7bfda067-6e35-4af5-a9c4-4b3b5f357871___RS_HL%201813.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Potato___healthy",
+    "predicted": "Potato___healthy",
+    "score": 0.9936419129371643,
+    "image": "/test-images/e90fa394857caaa3f4853bae.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Potato___healthy/b8b7b98a-eb1a-4213-9b0b-aeef4df427e8___RS_HL%201858.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Potato___healthy",
+    "predicted": "Potato___healthy",
+    "score": 0.9540421962738037,
+    "image": "/test-images/ea670134ff78cf3effc45ad2.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Potato___healthy/163ada72-4288-4f85-a3c1-feed23c8d1de___RS_HL%201940.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Potato___healthy",
+    "predicted": "Potato___healthy",
+    "score": 0.9496743083000183,
+    "image": "/test-images/f8a8a565b2d0b58a0a40c0c5.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Potato___healthy/d227e4c8-e203-4aa4-b813-25b96baa2869___RS_HL%201831.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Raspberry___healthy",
+    "predicted": "Raspberry___healthy",
+    "score": 0.9358212351799011,
+    "image": "/test-images/02fb1f1c67352875e00eea60.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Raspberry___healthy/9f68ec7a-d884-49ec-a712-b9e884659be1___Mary_HL%209208.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Raspberry___healthy",
+    "predicted": "Raspberry___healthy",
+    "score": 0.380073219537735,
+    "image": "/test-images/0fafa451a43190dd65b4c975.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Raspberry___healthy/b1a516b2-f06e-4ed8-b402-493f65d9ab9f___Mary_HL%206237.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Raspberry___healthy",
+    "predicted": "Raspberry___healthy",
+    "score": 0.9926202297210693,
+    "image": "/test-images/46ebc24beeeb56518e731541.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Raspberry___healthy/47bf725b-8d18-4469-89e4-43f9102e6e48___Mary_HL%206276.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Raspberry___healthy",
+    "predicted": "Raspberry___healthy",
+    "score": 0.9998112320899963,
+    "image": "/test-images/a40ec2fc83ef147ea3f77e9f.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Raspberry___healthy/e452ca17-7fa7-4950-91da-e1a626fbc126___Mary_HL%206311.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Raspberry___healthy",
+    "predicted": "Raspberry___healthy",
+    "score": 0.8137115240097046,
+    "image": "/test-images/ca76c62c90a2eb03d81c4093.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Raspberry___healthy/4333640a-cdfb-4280-a11b-b5a436eece9c___Mary_HL%206405.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Raspberry___healthy",
+    "predicted": "Raspberry___healthy",
+    "score": 0.9896653294563293,
+    "image": "/test-images/d56e180f8bfb28adb822c293.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Raspberry___healthy/d9436595-169f-44d7-a499-11d2a21647ad___Mary_HL%206339.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Soybean___healthy",
+    "predicted": "Soybean___healthy",
+    "score": 0.5809646248817444,
+    "image": "/test-images/05462cc610b867ed41d27adc.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Soybean___healthy/83f65e3b-a337-4826-a617-0fc9ab58f55a___RS_HL%205399.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Soybean___healthy",
+    "predicted": "Soybean___healthy",
+    "score": 0.7131079435348511,
+    "image": "/test-images/1abf4318840afe90368e0abb.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Soybean___healthy/fa1264f3-3318-4c93-8408-9707cf1cb6a4___RS_HL%205956.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Soybean___healthy",
+    "predicted": "Soybean___healthy",
+    "score": 0.9283990263938904,
+    "image": "/test-images/2c2b9facd76e4cb02f4a2b69.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Soybean___healthy/9bf7f397-91a2-47d2-b758-2df4d371a79a___RS_HL%206428.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Soybean___healthy",
+    "predicted": "Soybean___healthy",
+    "score": 0.7460302710533142,
+    "image": "/test-images/39654bc19c83b5515d1afeaa.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Soybean___healthy/d631065f-c8a5-4603-87e9-b3a3605953f5___RS_HL%203504.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Soybean___healthy",
+    "predicted": "Soybean___healthy",
+    "score": 0.5355768799781799,
+    "image": "/test-images/7ab6fc6a5aad81f7d0a8cfdf.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Soybean___healthy/5092640d-d7f2-4415-8e84-2ea6d9ad8f29___RS_HL%206126.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Soybean___healthy",
+    "predicted": "Soybean___healthy",
+    "score": 0.7866724133491516,
+    "image": "/test-images/9ccf18c6dcbcdb795a66135c.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Soybean___healthy/0077d9d2-1a29-4b39-a992-125a5a676ae7___RS_HL%205815.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Squash___Powdery_mildew",
+    "predicted": "Squash___Powdery_mildew",
+    "score": 0.6443594098091125,
+    "image": "/test-images/03b2d2529333070bf735318a.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Squash___Powdery_mildew/846edb15-441c-47e3-8ab6-6db02f28e040___UMD_Powd.M%209647.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Squash___Powdery_mildew",
+    "predicted": "Squash___Powdery_mildew",
+    "score": 0.9700156450271606,
+    "image": "/test-images/337912947d1047e10b22cc0c.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Squash___Powdery_mildew/a8556dae-fdf9-4e0b-ac95-ffce56f81f37___UMD_Powd.M%200678.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Squash___Powdery_mildew",
+    "predicted": "Squash___Powdery_mildew",
+    "score": 0.9962732791900635,
+    "image": "/test-images/4050f5b2c4ab280af1893380.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Squash___Powdery_mildew/469c67bd-b735-442a-93f0-20885fbb3fb5___MD_Powd.M%200819.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Squash___Powdery_mildew",
+    "predicted": "Squash___Powdery_mildew",
+    "score": 0.998539924621582,
+    "image": "/test-images/48a06d83e4f77fe89082a7d9.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Squash___Powdery_mildew/47c28c91-ee65-435c-99ee-ea617deb1710___UMD_Powd.M%200682.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Squash___Powdery_mildew",
+    "predicted": "Squash___Powdery_mildew",
+    "score": 0.9999302625656128,
+    "image": "/test-images/923011a4f0c6c69c7c8a30a8.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Squash___Powdery_mildew/5371eada-3436-4e80-920c-904c66938ab1___MD_Powd.M%200452.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Squash___Powdery_mildew",
+    "predicted": "Squash___Powdery_mildew",
+    "score": 0.9758217930793762,
+    "image": "/test-images/ed3898b09afc6b0cb5e4ee00.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Squash___Powdery_mildew/e6988ba5-e3b5-4bee-8fe2-9a078e701a2e___UMD_Powd.M%209946.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Strawberry___Leaf_scorch",
+    "predicted": "Strawberry___Leaf_scorch",
+    "score": 0.9966791868209839,
+    "image": "/test-images/0312c31d1e7ef4ab59dfdb40.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Strawberry___Leaf_scorch/b67fa831-943c-41d4-9c7c-978dba390916___RS_L.Scorch%200967.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Strawberry___Leaf_scorch",
+    "predicted": "Strawberry___Leaf_scorch",
+    "score": 0.9654006958007812,
+    "image": "/test-images/0edc9ec4fc29cda090cba5f3.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Strawberry___Leaf_scorch/88530a2d-30da-4c93-8dd7-f0535b9c948a___RS_L.Scorch%201557.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Strawberry___Leaf_scorch",
+    "predicted": "Strawberry___Leaf_scorch",
+    "score": 0.6901513934135437,
+    "image": "/test-images/450fae6143ed021666ec24a7.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Strawberry___Leaf_scorch/f107935e-2a68-4365-a8b4-a9b9bf9724b1___RS_L.Scorch%200114.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Strawberry___Leaf_scorch",
+    "predicted": "Strawberry___Leaf_scorch",
+    "score": 0.9060439467430115,
+    "image": "/test-images/5f9f6df28cdde945655a2439.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Strawberry___Leaf_scorch/665b7c37-0a43-473a-8ca2-19bdf7cbebb8___RS_L.Scorch%200847.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Strawberry___Leaf_scorch",
+    "predicted": "Strawberry___Leaf_scorch",
+    "score": 0.9959900975227356,
+    "image": "/test-images/f4deb3edc7e2ce85d7f5b9ca.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Strawberry___Leaf_scorch/4398c59e-dc1d-4778-8218-15804ac8f2b6___RS_L.Scorch%201606.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Strawberry___Leaf_scorch",
+    "predicted": "Strawberry___Leaf_scorch",
+    "score": 0.9301763772964478,
+    "image": "/test-images/f673d8bacceeeb5ead7e627a.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Strawberry___Leaf_scorch/e1d610a4-f47f-43e1-8a8d-e8514121b8c8___RS_L.Scorch%201210.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Strawberry___healthy",
+    "predicted": "Strawberry___healthy",
+    "score": 0.9458194375038147,
+    "image": "/test-images/048da7ceb2b6d95c9ccb6b63.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Strawberry___healthy/6980e462-3536-4e42-8924-8eda8c360fdc___RS_HL%204834.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Strawberry___healthy",
+    "predicted": "Strawberry___healthy",
+    "score": 0.9858517050743103,
+    "image": "/test-images/5d5ea6894ac59732ad6ac179.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Strawberry___healthy/1d184771-bec1-4c8b-9391-d2a506b53e60___RS_HL%204704.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Strawberry___healthy",
+    "predicted": "Strawberry___healthy",
+    "score": 0.994120180606842,
+    "image": "/test-images/6d232f15e2f99c33a0f4fc79.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Strawberry___healthy/a1eddbee-09c4-4671-b079-b9ad9cdfbd46___RS_HL%201667.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Strawberry___healthy",
+    "predicted": "Strawberry___healthy",
+    "score": 0.8704468011856079,
+    "image": "/test-images/7212c3638aa08402f3df5369.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Strawberry___healthy/da4dcda4-9c5e-43e5-a19d-f13b53be68fc___RS_HL%202130.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Strawberry___healthy",
+    "predicted": "Strawberry___healthy",
+    "score": 0.9608334302902222,
+    "image": "/test-images/bcd98fca39d4e509741ad15c.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Strawberry___healthy/d1aee44a-b6bb-45b9-b7b6-5d553add8fd1___RS_HL%202163.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Strawberry___healthy",
+    "predicted": "Strawberry___healthy",
+    "score": 0.9777594208717346,
+    "image": "/test-images/d6acd264349bff92317941c9.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Strawberry___healthy/e54205fc-ef01-4553-8305-0067ebf3bdc5___RS_HL%201839.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Bacterial_spot",
+    "predicted": "Tomato___Bacterial_spot",
+    "score": 0.4509764313697815,
+    "image": "/test-images/0107e3d87263de03aed27084.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Bacterial_spot/8f6373d0-3b5a-4c5f-8b45-e5efe5a2fb5f___GCREC_Bact.Sp%205711.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Bacterial_spot",
+    "predicted": "Tomato___Bacterial_spot",
+    "score": 0.99455726146698,
+    "image": "/test-images/10047ff613344a5ab8395a08.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Bacterial_spot/a0eff094-61e4-42fc-999c-a290cc4c776d___GCREC_Bact.Sp%205708.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Bacterial_spot",
+    "predicted": "Tomato___Late_blight",
+    "score": 0.2985040247440338,
+    "image": "/test-images/2f46bfa6f40d928b9e65dbc4.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Bacterial_spot/23ee3cb6-dba9-479c-ae1e-ea34028f8066___GCREC_Bact.Sp%205753.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Bacterial_spot",
+    "predicted": "Tomato___Late_blight",
+    "score": 0.918994665145874,
+    "image": "/test-images/4fd92f803351f227d0d33829.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Bacterial_spot/25a52867-003f-4390-a80d-03c63c038e9a___UF.GRC_BS_Lab%20Leaf%200341.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Bacterial_spot",
+    "predicted": "Tomato___Bacterial_spot",
+    "score": 0.6767140030860901,
+    "image": "/test-images/7bbc9fd82b9053abe9d44d60.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Bacterial_spot/fe1532f6-a66d-4705-b0ab-7e5ed6f9b81a___GCREC_Bact.Sp%206346.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Bacterial_spot",
+    "predicted": "Tomato___Septoria_leaf_spot",
+    "score": 0.5145140886306763,
+    "image": "/test-images/84da18bd0419f71c3cff8be1.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Bacterial_spot/476d4ff7-197e-4721-9875-527342fc4647___GCREC_Bact.Sp%203467.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Early_blight",
+    "predicted": "Tomato___Early_blight",
+    "score": 0.443156898021698,
+    "image": "/test-images/1fb99a80547c63e78fd906ed.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Early_blight/cbff5638-51d0-4eae-90a2-9ce6e00acf9b___RS_Erly.B%209456.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Early_blight",
+    "predicted": "Tomato___Target_Spot",
+    "score": 0.6032926440238953,
+    "image": "/test-images/6f319beb0d6b35b42facfd45.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Early_blight/48dd3efc-400d-4b81-a569-13a51083df58___RS_Erly.B%207718.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Early_blight",
+    "predicted": "Tomato___Septoria_leaf_spot",
+    "score": 0.7645835876464844,
+    "image": "/test-images/7f7ac640fae92652ae64251d.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Early_blight/2586a260-ecf6-40e8-aa11-4b8a50845575___RS_Erly.B%207833.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Early_blight",
+    "predicted": "Tomato___Leaf_Mold",
+    "score": 0.7134312391281128,
+    "image": "/test-images/98f405058576cf2189778984.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Early_blight/98009062-b345-4f14-bc90-f458e6027918___RS_Erly.B%207411.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Early_blight",
+    "predicted": "Tomato___Bacterial_spot",
+    "score": 0.6584234237670898,
+    "image": "/test-images/b5414cba29146f6aedd75921.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Early_blight/b6d8ce15-f786-4998-a67c-1390da696a07___RS_Erly.B%209521.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Early_blight",
+    "predicted": "Tomato___Early_blight",
+    "score": 0.6648859977722168,
+    "image": "/test-images/eef6bfe116d5eac8241bc7e4.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Early_blight/e31c2f10-8b8d-4aec-9bc7-764d2995ebec___RS_Erly.B%207398.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Late_blight",
+    "predicted": "Tomato___Late_blight",
+    "score": 0.3873526155948639,
+    "image": "/test-images/276af6ea666ea5bec6f20662.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Late_blight/cad32686-aa52-4c8d-85e7-2578027af2a5___RS_Late.B%204857.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Late_blight",
+    "predicted": "Potato___Late_blight",
+    "score": 0.8849303722381592,
+    "image": "/test-images/2c273d5c46a905f7f0c45269.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Late_blight/88e31b4e-77e8-46ed-8e90-e48e6ec4e8eb___RS_Late.B%207077.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Late_blight",
+    "predicted": "Blueberry___healthy",
+    "score": 0.494020938873291,
+    "image": "/test-images/6be5068fa7a2840c09592683.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Late_blight/a01034d4-69a1-4a6f-b05a-9561acba2ff2___GHLB2%20Leaf%209057.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Late_blight",
+    "predicted": "Tomato___Early_blight",
+    "score": 0.6109592318534851,
+    "image": "/test-images/9a11d616f6fa5da1ec9fd878.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Late_blight/42925d12-5478-4773-acdd-88b8361f8bb9___RS_Late.B%205458.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Late_blight",
+    "predicted": "Tomato___Late_blight",
+    "score": 0.7146494388580322,
+    "image": "/test-images/bebbdfbd91107a792c815255.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Late_blight/952aafef-3bea-457b-aebb-1c66af1f5eb0___RS_Late.B%205020.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Late_blight",
+    "predicted": "Tomato___Late_blight",
+    "score": 0.8522201180458069,
+    "image": "/test-images/e396a14503ebff8af097d8ff.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Late_blight/59c4daa6-f757-4c29-abcd-e1e30153c7e5___GHLB2%20Leaf%209073.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Leaf_Mold",
+    "predicted": "Tomato___Leaf_Mold",
+    "score": 0.9982751607894897,
+    "image": "/test-images/2d89e85e0ed1c08fb3b3fc87.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Leaf_Mold/1531d75f-303f-486d-a690-0318258e5477___Crnl_L.Mold%206977.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Leaf_Mold",
+    "predicted": "Tomato___Leaf_Mold",
+    "score": 0.936985194683075,
+    "image": "/test-images/3f4aeda816147501c2b95a0e.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Leaf_Mold/9622ac01-44eb-46b1-99cf-811d655ad6a8___Crnl_L.Mold%208801.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Leaf_Mold",
+    "predicted": "Tomato___Leaf_Mold",
+    "score": 0.699380099773407,
+    "image": "/test-images/4ae438657d6d32382867f6d7.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Leaf_Mold/7b1a4b49-7b2f-435b-b6e0-2e3d7ea81d17___Crnl_L.Mold%208987.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Leaf_Mold",
+    "predicted": "Tomato___Tomato_mosaic_virus",
+    "score": 0.39738449454307556,
+    "image": "/test-images/4d706062815f210b712d177b.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Leaf_Mold/dc98f601-174f-481d-a666-6af979c61d4f___Crnl_L.Mold%206859.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Leaf_Mold",
+    "predicted": "Tomato___Leaf_Mold",
+    "score": 0.9988009929656982,
+    "image": "/test-images/542879a2988507b4010758f5.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Leaf_Mold/90150c9b-42f9-4e57-9ef4-2e9355e66d45___Crnl_L.Mold%206633.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Leaf_Mold",
+    "predicted": "Tomato___Septoria_leaf_spot",
+    "score": 0.7061893343925476,
+    "image": "/test-images/e258e204250611a733214143.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Leaf_Mold/760c9629-46ea-41dc-8a59-5ddff5352e86___Crnl_L.Mold%208635.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Septoria_leaf_spot",
+    "predicted": "Tomato___Bacterial_spot",
+    "score": 0.33393242955207825,
+    "image": "/test-images/0af766f5538d04c5757c7521.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Septoria_leaf_spot/6a04517f-4377-4f85-a0de-96cdf3491896___Matt.S_CG%206236.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Septoria_leaf_spot",
+    "predicted": "Tomato___Leaf_Mold",
+    "score": 0.4754392206668854,
+    "image": "/test-images/3a4e02104ad96ffac8bce38f.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Septoria_leaf_spot/7387cd69-82f1-4fe3-95d9-b0109e32d4ef___Matt.S_CG%207505.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Septoria_leaf_spot",
+    "predicted": "Tomato___Septoria_leaf_spot",
+    "score": 0.7168853282928467,
+    "image": "/test-images/4ca7b3c91083217829ad56aa.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Septoria_leaf_spot/86726614-43a7-445c-a854-153e3830cbcc___Matt.S_CG%207686.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Septoria_leaf_spot",
+    "predicted": "Tomato___Leaf_Mold",
+    "score": 0.2656092941761017,
+    "image": "/test-images/9e0d8e3c2794d47cadc7ea2e.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Septoria_leaf_spot/607b27f9-5ab5-427a-a2f8-4ca986d6e7b7___JR_Sept.L.S%202650.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Septoria_leaf_spot",
+    "predicted": "Tomato___Tomato_mosaic_virus",
+    "score": 0.8420699834823608,
+    "image": "/test-images/d141a1209e77bae8f7c00675.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Septoria_leaf_spot/650abe19-6687-4d96-ad08-1c887b8c2a62___JR_Sept.L.S%208497.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Septoria_leaf_spot",
+    "predicted": "Tomato___Bacterial_spot",
+    "score": 0.8523918986320496,
+    "image": "/test-images/f7ec8fcfba848d83b05f44bd.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Septoria_leaf_spot/cbb5096f-9a1f-4ffc-8b08-cfc4d9712f07___Matt.S_CG%201148.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Spider_mites Two-spotted_spider_mite",
+    "predicted": "Tomato___Spider_mites Two-spotted_spider_mite",
+    "score": 0.37814071774482727,
+    "image": "/test-images/310f254524aeeec09208a88a.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Spider_mites%20Two-spotted_spider_mite/e4136455-c279-44f4-9996-c553e4f11245___Com.G_SpM_FL%208557.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Spider_mites Two-spotted_spider_mite",
+    "predicted": "Tomato___Spider_mites Two-spotted_spider_mite",
+    "score": 0.7866430878639221,
+    "image": "/test-images/73d9a670d5b5178a2f9057d5.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Spider_mites%20Two-spotted_spider_mite/b0d67356-4a29-4265-b549-3dc32c654c27___Com.G_SpM_FL%209365.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Spider_mites Two-spotted_spider_mite",
+    "predicted": "Tomato___Spider_mites Two-spotted_spider_mite",
+    "score": 0.4984223246574402,
+    "image": "/test-images/981e34b7a9d1c36bceab5ac5.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Spider_mites%20Two-spotted_spider_mite/128451c9-2ad2-44b3-8188-82ee11bcb6d5___Com.G_SpM_FL%201157.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Spider_mites Two-spotted_spider_mite",
+    "predicted": "Tomato___Spider_mites Two-spotted_spider_mite",
+    "score": 0.6974160671234131,
+    "image": "/test-images/a29f4887a26ca3897688ff10.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Spider_mites%20Two-spotted_spider_mite/03fa54ef-d6cc-40f3-8ae2-469d1ab5b541___Com.G_SpM_FL%209653.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Spider_mites Two-spotted_spider_mite",
+    "predicted": "Tomato___Spider_mites Two-spotted_spider_mite",
+    "score": 0.5702798366546631,
+    "image": "/test-images/ba6f082fc96a2ba95dac83a5.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Spider_mites%20Two-spotted_spider_mite/c7f31a82-edfb-4462-88d9-d284b51aef83___Com.G_SpM_FL%208979.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Spider_mites Two-spotted_spider_mite",
+    "predicted": "Tomato___Spider_mites Two-spotted_spider_mite",
+    "score": 0.8897725939750671,
+    "image": "/test-images/d810534935e23b0ccf4f858a.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Spider_mites%20Two-spotted_spider_mite/089621fa-9c68-4401-a964-ee3383a31cd6___Com.G_SpM_FL%208554.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Target_Spot",
+    "predicted": "Tomato___Target_Spot",
+    "score": 0.520603358745575,
+    "image": "/test-images/0ffa1edd59122cca56d7a3d9.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Target_Spot/c6fc37bf-8462-49c9-ac5c-a5f078e34ea4___Com.G_TgS_FL%207958.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Target_Spot",
+    "predicted": "Tomato___Target_Spot",
+    "score": 0.72536700963974,
+    "image": "/test-images/1b7962d87328c645d469aa56.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Target_Spot/0825b4fc-d76b-446c-834e-78de8e72be38___Com.G_TgS_FL%201015.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Target_Spot",
+    "predicted": "Tomato___Target_Spot",
+    "score": 0.6300056576728821,
+    "image": "/test-images/30f6c9e04c6a138abd2d0d02.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Target_Spot/dd3d0413-2148-40fb-9707-21899ff9a2b4___Com.G_TgS_FL%209743.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Target_Spot",
+    "predicted": "Tomato___Septoria_leaf_spot",
+    "score": 0.5601099133491516,
+    "image": "/test-images/8ab82c6a832192874e21e8a2.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Target_Spot/636eb33d-ba3a-446b-8a98-993ae5c08a20___Com.G_TgS_FL%200924.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Target_Spot",
+    "predicted": "Tomato___Target_Spot",
+    "score": 0.9572819471359253,
+    "image": "/test-images/bb3f4b595a40d6f22382fd2d.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Target_Spot/c91d0d6a-e92f-4cac-a8ca-a21e25c15ae8___Com.G_TgS_FL%201066.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Target_Spot",
+    "predicted": "Tomato___Target_Spot",
+    "score": 0.5054514408111572,
+    "image": "/test-images/e14fc1c4fe3d948f2b9503a4.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Target_Spot/8ba6d847-4193-43af-a999-8c7404700e83___Com.G_TgS_FL%209721.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "predicted": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "score": 0.9994744658470154,
+    "image": "/test-images/1da15e6093b1df6ce704e56c.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/785b8aa5-f6e9-4e47-8b65-28d32572912e___UF.GRC_YLCV_Lab%2002386.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "predicted": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "score": 0.9988299012184143,
+    "image": "/test-images/2579d28aa3ee4322bd7185d0.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/4685f4da-68f9-42e2-be02-ed5efd249606___YLCV_GCREC%202669.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "predicted": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "score": 0.7886871099472046,
+    "image": "/test-images/6420a3915dc0b551645582ad.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/23c2c8e1-b851-419e-aa39-3715bfbcfced___UF.GRC_YLCV_Lab%2002975.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "predicted": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "score": 0.9892662763595581,
+    "image": "/test-images/bced1e967079166b22efb390.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/64031d02-1e3e-4f59-a5d6-108050ebe306___UF.GRC_YLCV_Lab%2001568.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "predicted": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "score": 0.9981657862663269,
+    "image": "/test-images/e77f936096b71bcb92df5137.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/24473f5a-6be1-41d6-a3b6-ab4ffd4423cd___YLCV_NREC%202076.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "predicted": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "score": 0.9489416480064392,
+    "image": "/test-images/ea50b3b524537c939addc0b8.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/c4ee35e0-9d43-4b21-87b8-19515c03ba00___YLCV_GCREC%202674.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Tomato_mosaic_virus",
+    "predicted": "Tomato___Tomato_mosaic_virus",
+    "score": 0.9705042839050293,
+    "image": "/test-images/0f551180d72679f00ce2a6b0.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Tomato_mosaic_virus/875b2d3c-44cd-440c-8807-8f52b1e7d45a___PSU_CG%202318.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Tomato_mosaic_virus",
+    "predicted": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "score": 0.6347475051879883,
+    "image": "/test-images/1c3402cda0de5f8623427e34.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Tomato_mosaic_virus/d8106a03-3742-4e57-9ea7-d634b56c76cf___PSU_CG%202265.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Tomato_mosaic_virus",
+    "predicted": "Tomato___Tomato_mosaic_virus",
+    "score": 0.9849608540534973,
+    "image": "/test-images/4f91e53e43102629f89e8f59.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Tomato_mosaic_virus/526552ed-aa23-41e6-a79f-05f8fca5162d___PSU_CG%202090.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Tomato_mosaic_virus",
+    "predicted": "Tomato___Tomato_mosaic_virus",
+    "score": 0.9642159938812256,
+    "image": "/test-images/5943ff587f049823bed41ac4.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Tomato_mosaic_virus/0ce34f26-3bd6-420e-ba31-0373b465f267___PSU_CG%202099.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Tomato_mosaic_virus",
+    "predicted": "Tomato___Tomato_mosaic_virus",
+    "score": 0.9805485010147095,
+    "image": "/test-images/c4dceed80ad040d5eb650168.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Tomato_mosaic_virus/da2bbe3c-5626-46d2-9640-2da89552f113___PSU_CG%202319.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___Tomato_mosaic_virus",
+    "predicted": "Tomato___Tomato_mosaic_virus",
+    "score": 0.9673606157302856,
+    "image": "/test-images/d15c91925188a77ca7195d3b.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Tomato_mosaic_virus/57b10f20-7819-40b1-924c-b484c42c515f___PSU_CG%202356.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___healthy",
+    "predicted": "Tomato___Bacterial_spot",
+    "score": 0.675366222858429,
+    "image": "/test-images/0e82831d8182f08b77f387b0.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___healthy/1479f22a-c0d6-4dac-a752-578f575f276d___GH_HL%20Leaf%20173.5.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___healthy",
+    "predicted": "Tomato___healthy",
+    "score": 0.7896629571914673,
+    "image": "/test-images/3626d2debfd2b6fbd0943989.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___healthy/e25bc3a8-dd00-4c02-9f4e-81e6cf682729___RS_HL%200101.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___healthy",
+    "predicted": "Tomato___Target_Spot",
+    "score": 0.7944065928459167,
+    "image": "/test-images/3e472d7b454889cb81f93d96.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___healthy/9d447b38-bd33-46f0-880b-324481fbae19___RS_HL%200366.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___healthy",
+    "predicted": "Tomato___Target_Spot",
+    "score": 0.8298468589782715,
+    "image": "/test-images/7fa49bfa21ed9a655e6f3798.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___healthy/977bcf65-3e68-4be3-bb8a-4a860a6fef9d___RS_HL%209986.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___healthy",
+    "predicted": "Tomato___healthy",
+    "score": 0.9603012800216675,
+    "image": "/test-images/a42716543c7689dbae5efbbc.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___healthy/47a9bf22-281f-49d6-a03a-97be4983fc68___RS_HL%200604.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  },
+  {
+    "actual": "Tomato___healthy",
+    "predicted": "Soybean___healthy",
+    "score": 0.6403794884681702,
+    "image": "/test-images/ef88fa579f4e54a39a5d948e.jpg",
+    "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___healthy/d688345e-4491-4f31-b2f4-d9111a12c2dd___GH_HL%20Leaf%20288.JPG",
+    "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b"
+  }
+]

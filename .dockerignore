@@ -1,0 +1,9 @@
+.venv
+.git
+web/node_modules
+**/__pycache__
+.pytest_cache
+storage
+database/*.db*
+.env
+data/PlantVillage

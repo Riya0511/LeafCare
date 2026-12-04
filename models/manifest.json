@@ -1,0 +1,18 @@
+{
+  "model_sha256": "2144b545acb3d3a3123a367215be03d445df25086f50f13ca1289e354408431b",
+  "classes_sha256": "16925c0cb74cd5be219eb9e8cf87f0fa4f5c255f49b8db7c865c55050cb7d307",
+  "input_contract": "rgb224_mobilenetv2_minus1_plus1",
+  "architecture": "MobileNetV2 + GAP + Dense128 + Softmax38",
+  "scope": "PlantVillage laboratory pilot; not full dataset, not field-validated",
+  "dataset": "Original PlantVillage pilot (official splits, see provenance)",
+  "temperature": 1.01426853981116,
+  "split_counts": {
+    "train": 904,
+    "validation": 228,
+    "test": 228
+  },
+  "leaf_metadata_mapped": 961,
+  "leaf_metadata_total": 1360,
+  "seed": 2026,
+  "tensorflow_version": "2.21.0"
+}
