@@ -1,4 +1,4 @@
-"""PHYTO AI — real diagnostic inference and botanical education."""
+"""LeafCare — real diagnostic inference and botanical education."""
 import hashlib, json, uuid
 from datetime import datetime, timezone
 from pathlib import Path
@@ -14,7 +14,7 @@ from backend.prediction import load_engine, ModelUnavailable, predict, artifact_
 from backend.gradcam import compute_gradcam, visualization
 from frontend import hero, tissue, compare, scan_preview
 
-st.set_page_config(page_title="PHYTO AI | Botanical Intelligence",page_icon="🌿",layout="wide",initial_sidebar_state="collapsed")
+st.set_page_config(page_title="LeafCare | Botanical Intelligence",page_icon="🌿",layout="wide",initial_sidebar_state="collapsed")
 st.markdown(f"<style>{(ROOT/'frontend'/'styles.css').read_text()}</style>",unsafe_allow_html=True)
 catalog=records()
 crops=sorted({info["crop"] for info in catalog.values()})
@@ -34,7 +34,7 @@ def title(kicker,heading,subtitle):
 def display_label(label):
     d=catalog[label]; return f"{d['crop']} · {d['disease']}"
 def page_footer():
-    st.markdown('<div class="footerline">PHYTO AI &nbsp; / &nbsp; RESEARCH PROTOTYPE &nbsp; / &nbsp; GYAN GANGA INSTITUTE OF TECHNOLOGY AND SCIENCES</div>',unsafe_allow_html=True)
+    st.markdown('<div class="footerline">LeafCare &nbsp; / &nbsp; RESEARCH PROTOTYPE &nbsp; / &nbsp; GYAN GANGA INSTITUTE OF TECHNOLOGY AND SCIENCES</div>',unsafe_allow_html=True)
 def signature():
     return tuple((p.name,p.stat().st_size,p.stat().st_mtime_ns) if p.exists() else (p.name,0,0) for p in [MODELS/"plant_disease_model.keras",MODELS/"class_names.json",MODELS/"manifest.json"])
 @st.cache_resource(show_spinner=False)
@@ -73,7 +73,7 @@ def recovery(d,uncertain=False):
     st.caption("Use chemical or biological controls only after confirming the problem, according to locally registered labels and qualified agricultural advice. No pesticide dosage is inferred from a photograph.")
 
 # Persistent UI and navigation.
-st.markdown('<div class="brand"><span class="mark">◈</span><div><div class="brandname">PHYTO AI</div><small>BOTANICAL INTELLIGENCE LABORATORY</small></div></div>',unsafe_allow_html=True)
+st.markdown('<div class="brand"><span class="mark">◈</span><div><div class="brandname">LeafCare</div><small>BOTANICAL INTELLIGENCE LABORATORY</small></div></div>',unsafe_allow_html=True)
 with st.sidebar:
     st.markdown("### Display settings")
     light=st.toggle("Lightweight rendering",value=False,key="lightweight")
